@@ -1,4 +1,4 @@
-# MazeAI 
+# Tic Tac Toe 
 
 Tic-Tac-Toe game I created when I was about 15 years old. It works poorly because you must enter the coordinates of each move instead of clicking on the cells, but it supports any board size.
 
