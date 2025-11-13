@@ -4,12 +4,12 @@ Tic-Tac-Toe game I created when I was about 15 years old. It works poorly becaus
 
 
 **Created:** 2020
-**Test:** - [Website](https://rezocrypt.github.io/MazeAI/)
+**Test:** - [Website](https://rezocrypt.github.io/Tic-Tac-Toe/)
 
 
 ## Project Resources
 
-- [Website](https://rezocrypt.github.io/MazeAI/)
+- [Website](https://rezocrypt.github.io/Tic-Tac-Toe/)
 - [Github Repo](https://rezocrypt.github.io/MazeAI/)
 
 
